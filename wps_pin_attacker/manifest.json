@@ -1,0 +1,11 @@
+{
+  "id": "wps_pin_attacker",
+  "name": "Wps Pin Attacker",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Tools",
+  "size": "2 KiB",
+  "description": "A tool for Wi-Fi analysis.",
+  "script_filename": "wps_pin_attacker.py",
+  "changelog": "v1.0 - Initial release."
+}

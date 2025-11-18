@@ -1,0 +1,11 @@
+{
+  "id": "udp_packet_injector",
+  "name": "Udp Packet Injector",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Network",
+  "size": "2 KiB",
+  "description": "A general purpose network tool.",
+  "script_filename": "udp_packet_injector.py",
+  "changelog": "v1.0 - Initial release."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "client_analyzer",
+  "name": "Client Analyzer",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Wi-Fi",
+  "size": "2 KiB",
+  "description": "A tool for Wi-Fi analysis.",
+  "script_filename": "client_analyzer.py",
+  "changelog": "v1.0 - Initial release."
+}

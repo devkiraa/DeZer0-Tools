@@ -1,0 +1,11 @@
+{
+  "id": "connection_hijacker",
+  "name": "Connection Hijacker",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Tools",
+  "size": "2 KiB",
+  "description": "A tool for Bluetooth analysis.",
+  "script_filename": "connection_hijacker.py",
+  "changelog": "v1.0 - Initial release."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "coap_server_finder",
+  "name": "Coap Server Finder",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Tools",
+  "size": "2 KiB",
+  "description": "A general purpose network tool.",
+  "script_filename": "coap_server_finder.py",
+  "changelog": "v1.0 - Initial release.",
+  "parameters": [
+    {
+      "name": "subnet",
+      "label": "Subnet",
+      "type": "text",
+      "required": true,
+      "default": "192.168.1"
+    }
+  ]
+}

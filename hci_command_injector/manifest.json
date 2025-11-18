@@ -1,0 +1,11 @@
+{
+  "id": "hci_command_injector",
+  "name": "Hci Command Injector",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Bluetooth",
+  "size": "2 KiB",
+  "description": "A tool for Bluetooth analysis.",
+  "script_filename": "hci_command_injector.py",
+  "changelog": "v1.0 - Initial release."
+}

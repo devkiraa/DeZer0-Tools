@@ -131,6 +131,74 @@ def run_scan():
     # Send the final result object back to the app using the RESULT: prefix
     print("RESULT:" + ujson.dumps(results_payload))
 
+### 3\. Passing Parameters to Your Script (Optional)
+
+If your tool requires input parameters (e.g., a target IP address, a specific SSID), you can include a `config.json` file in your tool's directory. This file will be sent to the device along with your script. Your script can then read this file to get the parameters it needs.
+
+#### `config.json`:
+
+```json
+{
+  "target_ip": "192.168.1.1",
+  "port": 80
+}
+```
+
+#### Reading `config.json` in Your Script:
+
+```python
+import ujson
+
+try:
+    with open('config.json', 'r') as f:
+        config = ujson.load(f)
+
+    target_ip = config.get("target_ip")
+    port = config.get("port")
+
+    print(f"Target IP: {target_ip}, Port: {port}")
+
+except OSError:
+    print("No config.json file found, using default values.")
+    # Set default values here
+
+```
+
+### 4\. The `parameters` Field in `manifest.json` (Optional)
+
+To allow the user to provide values for the parameters in `config.json`, you can add a `parameters` field to your `manifest.json` file. This field should be an array of objects, where each object defines a parameter.
+
+```json
+{
+  "id": "port_scanner",
+  "name": "Port Scanner",
+  ...
+  "parameters": [
+    {
+      "name": "target_ip",
+      "label": "Target IP Address",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "ports",
+      "label": "Ports to Scan",
+      "type": "text",
+      "required": true,
+      "default": "80,443"
+    }
+  ]
+}
+```
+
+**Parameter Fields:**
+
+*   **`name`**: The name of the parameter. This must match the key in `config.json`.
+*   **`label`**: The human-readable label for the parameter.
+*   **`type`**: The type of input to display to the user. Can be "text", "number", "password", or "checkbox".
+*   **`required`**: A boolean indicating whether the parameter is required.
+*   **`default`**: (Optional) The default value for the parameter.
+
 # --- Main execution of this script ---
 try:
     run_scan()

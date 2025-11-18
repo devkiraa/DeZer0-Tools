@@ -1,0 +1,11 @@
+{
+  "id": "deauth_packet_injector",
+  "name": "Deauth Packet Injector",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Wi-Fi",
+  "size": "3 KiB",
+  "description": "Sends deauthentication packets to disconnect a device from a network.",
+  "script_filename": "deauth_packet_injector.py",
+  "changelog": "v1.0 - Initial release."
+}

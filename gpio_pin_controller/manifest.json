@@ -1,0 +1,20 @@
+{
+  "id": "gpio_pin_controller",
+  "name": "Gpio Pin Controller",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Tools",
+  "size": "2 KiB",
+  "description": "A general purpose network tool.",
+  "script_filename": "gpio_pin_controller.py",
+  "changelog": "v1.0 - Initial release.",
+  "parameters": [
+    {
+      "name": "pin_number",
+      "label": "Pin Number",
+      "type": "number",
+      "required": true,
+      "default": 2
+    }
+  ]
+}

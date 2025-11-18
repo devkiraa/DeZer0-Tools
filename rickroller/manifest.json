@@ -1,0 +1,11 @@
+{
+  "id": "rickroller",
+  "name": "Rickroller",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Bluetooth",
+  "size": "2 KiB",
+  "description": "Sends a BLE advertisement for a Rick Astley video.",
+  "script_filename": "rickroller.py",
+  "changelog": "v1.0 - Initial release."
+}

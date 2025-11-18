@@ -1,0 +1,11 @@
+{
+  "id": "signal_strength_analyzer",
+  "name": "Signal Strength Analyzer",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Bluetooth",
+  "size": "2 KiB",
+  "description": "A tool for Bluetooth analysis.",
+  "script_filename": "signal_strength_analyzer.py",
+  "changelog": "v1.0 - Initial release."
+}

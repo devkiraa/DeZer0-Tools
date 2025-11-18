@@ -1,0 +1,11 @@
+{
+  "id": "wifi_password_cracker",
+  "name": "WiFi Password Cracker",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Wi-Fi",
+  "size": "1 KiB",
+  "description": "A placeholder for a Wi-Fi password cracking tool.",
+  "script_filename": "wifi_password_cracker.py",
+  "changelog": "v1.0 - Initial release."
+}
