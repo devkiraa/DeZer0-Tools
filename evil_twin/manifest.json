@@ -1,11 +1,11 @@
 {
-  "id": "evil_twin_ap",
-  "name": "Evil Twin AP",
+  "id": "evil_twin",
+  "name": "Evil Twin",
   "author": "DeZer0 Team",
   "version": "v1.0",
   "category": "Wi-Fi",
   "size": "2 KiB",
   "description": "Creates a fake Wi-Fi Access Point to demonstrate SSID spoofing.",
-  "script_filename": "evil_twin_ap.py",
+  "script_filename": "evil_twin.py",
   "changelog": "v1.0 - Initial release."
 }

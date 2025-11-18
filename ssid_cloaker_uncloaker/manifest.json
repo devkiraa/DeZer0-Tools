@@ -1,0 +1,11 @@
+{
+  "id": "ssid_cloaker_uncloaker",
+  "name": "Ssid Cloaker Uncloaker",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Tools",
+  "size": "2 KiB",
+  "description": "A tool for Wi-Fi analysis.",
+  "script_filename": "ssid_cloaker_uncloaker.py",
+  "changelog": "v1.0 - Initial release."
+}

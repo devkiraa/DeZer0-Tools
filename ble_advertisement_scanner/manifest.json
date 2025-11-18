@@ -1,0 +1,11 @@
+{
+  "id": "ble_advertisement_scanner",
+  "name": "BLE Advertisement Scanner",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Bluetooth",
+  "size": "2 KiB",
+  "description": "A tool for Bluetooth analysis.",
+  "script_filename": "ble_advertisement_scanner.py",
+  "changelog": "v1.0 - Initial release."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "handshake_sniffer",
+  "name": "Handshake Sniffer",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Wi-Fi",
+  "size": "2 KiB",
+  "description": "A tool for Wi-Fi analysis.",
+  "script_filename": "handshake_sniffer.py",
+  "changelog": "v1.0 - Initial release."
+}

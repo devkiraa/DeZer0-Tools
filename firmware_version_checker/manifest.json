@@ -1,0 +1,11 @@
+{
+  "id": "firmware_version_checker",
+  "name": "Firmware Version Checker",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Tools",
+  "size": "2 KiB",
+  "description": "A general purpose network tool.",
+  "script_filename": "firmware_version_checker.py",
+  "changelog": "v1.0 - Initial release."
+}

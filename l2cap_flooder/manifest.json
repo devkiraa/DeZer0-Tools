@@ -1,0 +1,11 @@
+{
+  "id": "l2cap_flooder",
+  "name": "L2cap Flooder",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Bluetooth",
+  "size": "2 KiB",
+  "description": "A tool for Bluetooth analysis.",
+  "script_filename": "l2cap_flooder.py",
+  "changelog": "v1.0 - Initial release."
+}

@@ -1,0 +1,11 @@
+{
+  "id": "bluetooth_address_spoofer",
+  "name": "Bluetooth Address Spoofer",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Bluetooth",
+  "size": "2 KiB",
+  "description": "A tool for Bluetooth analysis.",
+  "script_filename": "bluetooth_address_spoofer.py",
+  "changelog": "v1.0 - Initial release."
+}

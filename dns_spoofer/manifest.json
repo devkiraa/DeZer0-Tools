@@ -1,0 +1,11 @@
+{
+  "id": "dns_spoofer",
+  "name": "Dns Spoofer",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Wi-Fi",
+  "size": "2 KiB",
+  "description": "A tool for Wi-Fi analysis.",
+  "script_filename": "dns_spoofer.py",
+  "changelog": "v1.0 - Initial release."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ble_spoofer",
+  "name": "BLE Spoofer",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Bluetooth",
+  "size": "2 KiB",
+  "description": "Broadcasts a BLE advertisement with a custom name.",
+  "script_filename": "ble_spoofer.py",
+  "changelog": "v1.0 - Initial release.",
+  "parameters": [
+    {
+      "name": "name",
+      "label": "Advertisement Name",
+      "type": "text",
+      "required": true,
+      "default": "Free-BLE"
+    }
+  ]
+}

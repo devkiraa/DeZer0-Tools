@@ -1,0 +1,11 @@
+{
+  "id": "cred_phisher",
+  "name": "Credential Phisher",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Wi-Fi",
+  "size": "1 KiB",
+  "description": "A placeholder for a captive portal credential phisher.",
+  "script_filename": "cred_phisher.py",
+  "changelog": "v1.0 - Initial release."
+}
