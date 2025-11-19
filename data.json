@@ -1,0 +1,767 @@
+[
+  {
+    "id": "rickroller",
+    "name": "Rickroller",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Bluetooth",
+    "size": "2 KiB",
+    "description": "Sends a BLE advertisement for a Rick Astley video.",
+    "script_filename": "rickroller.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "bluetooth_address_spoofer",
+    "name": "Bluetooth Address Spoofer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Bluetooth",
+    "size": "2 KiB",
+    "description": "A tool for Bluetooth analysis.",
+    "script_filename": "bluetooth_address_spoofer.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "beacon_frame_spoofer",
+    "name": "Beacon Frame Spoofer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Wi-Fi",
+    "size": "2 KiB",
+    "description": "Creates fake Wi-Fi networks by sending spoofed beacon frames.",
+    "script_filename": "beacon_frame_spoofer.py",
+    "changelog": "v1.0 - Initial release.",
+    "parameters": [
+      {
+        "name": "ssid",
+        "label": "SSID",
+        "type": "text",
+        "required": true,
+        "default": "Free Public Wi-Fi"
+      }
+    ]
+  },
+  {
+    "id": "bluetooth_jammer",
+    "name": "Bluetooth Jammer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Bluetooth",
+    "size": "2 KiB",
+    "description": "A tool for Bluetooth analysis.",
+    "script_filename": "bluetooth_jammer.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "device_tracker",
+    "name": "Device Tracker",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Tools",
+    "size": "2 KiB",
+    "description": "A tool for Bluetooth analysis.",
+    "script_filename": "device_tracker.py",
+    "changelog": "v1.0 - Initial release.",
+    "parameters": [
+      {
+        "name": "target_address",
+        "label": "Target Address",
+        "type": "text",
+        "required": true,
+        "default": "00:00:00:00:00:00"
+      }
+    ]
+  },
+  {
+    "id": "eapol_start_injector",
+    "name": "Eapol Start Injector",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Wi-Fi",
+    "size": "2 KiB",
+    "description": "A tool for Wi-Fi analysis.",
+    "script_filename": "eapol_start_injector.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "ble_tracker",
+    "name": "BLE Tracker",
+    "author": "DeZer0 Team",
+    "version": "v1.0",
+    "category": "Bluetooth",
+    "size": "2 KiB",
+    "description": "Scans for nearby BLE devices like smart bands and headphones.",
+    "script_filename": "ble_tracker.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "arp_spoofer",
+    "name": "Arp Spoofer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Wi-Fi",
+    "size": "2 KiB",
+    "description": "A tool for Wi-Fi analysis.",
+    "script_filename": "arp_spoofer.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "signal_strength_analyzer",
+    "name": "Signal Strength Analyzer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Bluetooth",
+    "size": "2 KiB",
+    "description": "A tool for Bluetooth analysis.",
+    "script_filename": "signal_strength_analyzer.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "ntp_client",
+    "name": "NTP Client",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Network",
+    "size": "2 KiB",
+    "description": "Gets the current time from an NTP server.",
+    "script_filename": "ntp_client.py",
+    "changelog": "v1.0 - Initial release.",
+    "parameters": [
+      {
+        "name": "ssid",
+        "label": "WiFi SSID",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "password",
+        "label": "WiFi Password",
+        "type": "password",
+        "required": true
+      }
+    ]
+  },
+  {
+    "id": "pmkid_sniffer",
+    "name": "Pmkid Sniffer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Wi-Fi",
+    "size": "2 KiB",
+    "description": "A tool for Wi-Fi analysis.",
+    "script_filename": "pmkid_sniffer.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "mac_address_spoofer",
+    "name": "Mac Address Spoofer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Wi-Fi",
+    "size": "2 KiB",
+    "description": "A tool for Wi-Fi analysis.",
+    "script_filename": "mac_address_spoofer.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "uart_sniffer",
+    "name": "Uart Sniffer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Network",
+    "size": "2 KiB",
+    "description": "A general purpose network tool.",
+    "script_filename": "uart_sniffer.py",
+    "changelog": "v1.0 - Initial release.",
+    "parameters": [
+      {
+        "name": "uart_port",
+        "label": "UART Port",
+        "type": "number",
+        "required": true,
+        "default": 1
+      },
+      {
+        "name": "baud_rate",
+        "label": "Baud Rate",
+        "type": "number",
+        "required": true,
+        "default": 9600
+      }
+    ]
+  },
+  {
+    "id": "dns_spoofer",
+    "name": "Dns Spoofer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Wi-Fi",
+    "size": "2 KiB",
+    "description": "A tool for Wi-Fi analysis.",
+    "script_filename": "dns_spoofer.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "service_uuid_scanner",
+    "name": "Service Uuid Scanner",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Bluetooth",
+    "size": "2 KiB",
+    "description": "A tool for Bluetooth analysis.",
+    "script_filename": "service_uuid_scanner.py",
+    "changelog": "v1.0 - Initial release.",
+    "parameters": [
+      {
+        "name": "uuid",
+        "label": "Service UUID",
+        "type": "text",
+        "required": true,
+        "default": "0x180D"
+      }
+    ]
+  },
+  {
+    "id": "ping_sweeper",
+    "name": "Ping Sweeper",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Tools",
+    "size": "2 KiB",
+    "description": "A general purpose network tool.",
+    "script_filename": "ping_sweeper.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "http_header_analyzer",
+    "name": "Http Header Analyzer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Network",
+    "size": "2 KiB",
+    "description": "A general purpose network tool.",
+    "script_filename": "http_header_analyzer.py",
+    "changelog": "v1.0 - Initial release.",
+    "parameters": [
+      {
+        "name": "url",
+        "label": "URL",
+        "type": "text",
+        "required": true,
+        "default": "http://example.com"
+      }
+    ]
+  },
+  {
+    "id": "hci_command_injector",
+    "name": "Hci Command Injector",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Bluetooth",
+    "size": "2 KiB",
+    "description": "A tool for Bluetooth analysis.",
+    "script_filename": "hci_command_injector.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "ssid_cloaker_uncloaker",
+    "name": "Ssid Cloaker Uncloaker",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Tools",
+    "size": "2 KiB",
+    "description": "A tool for Wi-Fi analysis.",
+    "script_filename": "ssid_cloaker_uncloaker.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "null_probe_injector",
+    "name": "Null Probe Injector",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Wi-Fi",
+    "size": "2 KiB",
+    "description": "A tool for Wi-Fi analysis.",
+    "script_filename": "null_probe_injector.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "wifi_jammer",
+    "name": "Wifi Jammer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Wi-Fi",
+    "size": "2 KiB",
+    "description": "A tool for Wi-Fi analysis.",
+    "script_filename": "wifi_jammer.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "mqtt_broker_finder",
+    "name": "Mqtt Broker Finder",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Tools",
+    "size": "2 KiB",
+    "description": "A general purpose network tool.",
+    "script_filename": "mqtt_broker_finder.py",
+    "changelog": "v1.0 - Initial release.",
+    "parameters": [
+      {
+        "name": "subnet",
+        "label": "Subnet",
+        "type": "text",
+        "required": true,
+        "default": "192.168.1"
+      }
+    ]
+  },
+  {
+    "id": "bluetooth_protocol_analyzer",
+    "name": "Bluetooth Protocol Analyzer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Bluetooth",
+    "size": "2 KiB",
+    "description": "A tool for Bluetooth analysis.",
+    "script_filename": "bluetooth_protocol_analyzer.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "client_analyzer",
+    "name": "Client Analyzer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Wi-Fi",
+    "size": "2 KiB",
+    "description": "A tool for Wi-Fi analysis.",
+    "script_filename": "client_analyzer.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "firmware_version_checker",
+    "name": "Firmware Version Checker",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Tools",
+    "size": "2 KiB",
+    "description": "A general purpose network tool.",
+    "script_filename": "firmware_version_checker.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "handshake_sniffer",
+    "name": "Handshake Sniffer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Wi-Fi",
+    "size": "2 KiB",
+    "description": "A tool for Wi-Fi analysis.",
+    "script_filename": "handshake_sniffer.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "deauth_packet_injector",
+    "name": "Deauth Packet Injector",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Wi-Fi",
+    "size": "3 KiB",
+    "description": "Sends deauthentication packets to disconnect a device from a network.",
+    "script_filename": "deauth_packet_injector.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "gpio_pin_controller",
+    "name": "Gpio Pin Controller",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Tools",
+    "size": "2 KiB",
+    "description": "A general purpose network tool.",
+    "script_filename": "gpio_pin_controller.py",
+    "changelog": "v1.0 - Initial release.",
+    "parameters": [
+      {
+        "name": "pin_number",
+        "label": "Pin Number",
+        "type": "number",
+        "required": true,
+        "default": 2
+      }
+    ]
+  },
+  {
+    "id": "Binary_animation",
+    "name": "Binary Animation",
+    "author": "Gemini Code Assist",
+    "version": "v1.0",
+    "category": "Display",
+    "size": "1 KiB",
+    "description": "Displays a simple binary rain animation on the console.",
+    "script_filename": "Binary_animation.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "coap_server_finder",
+    "name": "Coap Server Finder",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Tools",
+    "size": "2 KiB",
+    "description": "A general purpose network tool.",
+    "script_filename": "coap_server_finder.py",
+    "changelog": "v1.0 - Initial release.",
+    "parameters": [
+      {
+        "name": "subnet",
+        "label": "Subnet",
+        "type": "text",
+        "required": true,
+        "default": "192.168.1"
+      }
+    ]
+  },
+  {
+    "id": "pairing_bypass_attacker",
+    "name": "Pairing Bypass Attacker",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Tools",
+    "size": "2 KiB",
+    "description": "A tool for Bluetooth analysis.",
+    "script_filename": "pairing_bypass_attacker.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "pairing_request_spoofer",
+    "name": "Pairing Request Spoofer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Bluetooth",
+    "size": "2 KiB",
+    "description": "A tool for Bluetooth analysis.",
+    "script_filename": "pairing_request_spoofer.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "wifi_password_cracker",
+    "name": "WiFi Password Cracker",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Wi-Fi",
+    "size": "1 KiB",
+    "description": "A placeholder for a Wi-Fi password cracking tool.",
+    "script_filename": "wifi_password_cracker.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "connection_parameter_modifier",
+    "name": "Connection Parameter Modifier",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Tools",
+    "size": "2 KiB",
+    "description": "A tool for Bluetooth analysis.",
+    "script_filename": "connection_parameter_modifier.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "udp_packet_injector",
+    "name": "Udp Packet Injector",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Network",
+    "size": "2 KiB",
+    "description": "A general purpose network tool.",
+    "script_filename": "udp_packet_injector.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "connection_hijacker",
+    "name": "Connection Hijacker",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Tools",
+    "size": "2 KiB",
+    "description": "A tool for Bluetooth analysis.",
+    "script_filename": "connection_hijacker.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "ble_advertisement_scanner",
+    "name": "BLE Advertisement Scanner",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Bluetooth",
+    "size": "2 KiB",
+    "description": "A tool for Bluetooth analysis.",
+    "script_filename": "ble_advertisement_scanner.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "evil_twin_creator",
+    "name": "Evil Twin Creator",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Wi-Fi",
+    "size": "2 KiB",
+    "description": "A tool for Wi-Fi analysis.",
+    "script_filename": "evil_twin_creator.py",
+    "changelog": "v1.0 - Initial release.",
+    "parameters": [
+      {
+        "name": "ssid",
+        "label": "SSID to Spoof",
+        "type": "text",
+        "required": true
+      }
+    ]
+  },
+  {
+    "id": "l2cap_flooder",
+    "name": "L2cap Flooder",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Bluetooth",
+    "size": "2 KiB",
+    "description": "A tool for Bluetooth analysis.",
+    "script_filename": "l2cap_flooder.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "probe_request_sniffer",
+    "name": "Probe Request Sniffer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Wi-Fi",
+    "size": "2 KiB",
+    "description": "A tool for Wi-Fi analysis.",
+    "script_filename": "probe_request_sniffer.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "packet_dropper",
+    "name": "Packet Dropper",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Tools",
+    "size": "2 KiB",
+    "description": "A tool for Wi-Fi analysis.",
+    "script_filename": "packet_dropper.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "evil_twin",
+    "name": "Evil Twin",
+    "author": "DeZer0 Team",
+    "version": "v1.0",
+    "category": "Wi-Fi",
+    "size": "2 KiB",
+    "description": "Creates a fake Wi-Fi Access Point to demonstrate SSID spoofing.",
+    "script_filename": "evil_twin.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "http_sniffer",
+    "name": "Http Sniffer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Wi-Fi",
+    "size": "2 KiB",
+    "description": "A tool for Wi-Fi analysis.",
+    "script_filename": "http_sniffer.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "ble_spoofer",
+    "name": "BLE Spoofer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Bluetooth",
+    "size": "2 KiB",
+    "description": "Broadcasts a BLE advertisement with a custom name.",
+    "script_filename": "ble_spoofer.py",
+    "changelog": "v1.0 - Initial release.",
+    "parameters": [
+      {
+        "name": "name",
+        "label": "Advertisement Name",
+        "type": "text",
+        "required": true,
+        "default": "Free-BLE"
+      }
+    ]
+  },
+  {
+    "id": "tcp_packet_injector",
+    "name": "Tcp Packet Injector",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Network",
+    "size": "2 KiB",
+    "description": "A general purpose network tool.",
+    "script_filename": "tcp_packet_injector.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "characteristic_reader_writer",
+    "name": "Characteristic Reader Writer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Tools",
+    "size": "2 KiB",
+    "description": "A tool for Bluetooth analysis.",
+    "script_filename": "characteristic_reader_writer.py",
+    "changelog": "v1.0 - Initial release.",
+    "parameters": [
+      {
+        "name": "target_address",
+        "label": "Target Address",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "service_uuid",
+        "label": "Service UUID",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "characteristic_uuid",
+        "label": "Characteristic UUID",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "write_value",
+        "label": "Value to Write (optional)",
+        "type": "text",
+        "required": false
+      }
+    ]
+  },
+  {
+    "id": "cred_phisher",
+    "name": "Credential Phisher",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Wi-Fi",
+    "size": "1 KiB",
+    "description": "A placeholder for a captive portal credential phisher.",
+    "script_filename": "cred_phisher.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "wifi_direct_scanner",
+    "name": "Wifi Direct Scanner",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Wi-Fi",
+    "size": "2 KiB",
+    "description": "A tool for Wi-Fi analysis.",
+    "script_filename": "wifi_direct_scanner.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "port_scanner",
+    "name": "Port Scanner",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Network",
+    "size": "2 KiB",
+    "description": "A general purpose network tool.",
+    "script_filename": "port_scanner.py",
+    "changelog": "v1.0 - Initial release.",
+    "parameters": [
+      {
+        "name": "target_ip",
+        "label": "Target IP",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "ports",
+        "label": "Ports (e.g. 80, 21-23)",
+        "type": "text",
+        "required": true,
+        "default": "1-1024"
+      }
+    ]
+  },
+  {
+    "id": "wifi_strength_analyzer",
+    "name": "Wifi Strength Analyzer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Wi-Fi",
+    "size": "2 KiB",
+    "description": "A tool for Wi-Fi analysis.",
+    "script_filename": "wifi_strength_analyzer.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "bluetooth_classic_scanner",
+    "name": "Bluetooth Classic Scanner",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Bluetooth",
+    "size": "2 KiB",
+    "description": "A tool for Bluetooth analysis.",
+    "script_filename": "bluetooth_classic_scanner.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "wps_pin_attacker",
+    "name": "Wps Pin Attacker",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Tools",
+    "size": "2 KiB",
+    "description": "A tool for Wi-Fi analysis.",
+    "script_filename": "wps_pin_attacker.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "gatt_server_explorer",
+    "name": "Gatt Server Explorer",
+    "author": "DeZer0 Tech team",
+    "version": "v1.0",
+    "category": "Tools",
+    "size": "2 KiB",
+    "description": "A tool for Bluetooth analysis.",
+    "script_filename": "gatt_server_explorer.py",
+    "changelog": "v1.0 - Initial release.",
+    "parameters": [
+      {
+        "name": "target_address",
+        "label": "Target Address",
+        "type": "text",
+        "required": true,
+        "default": "00:00:00:00:00:00"
+      }
+    ]
+  },
+  {
+    "id": "wifi_scanner",
+    "name": "Wi-Fi Scanner",
+    "author": "devkiraa",
+    "version": "v2.9",
+    "category": "Wi-Fi",
+    "size": "2 KiB",
+    "description": "Scans for nearby 2.4GHz Wi-Fi networks and displays the results.",
+    "script_filename": "wifi_scanner.py",
+    "changelog": "v1.0 - Initial release."
+  },
+  {
+    "id": "ble_scanner",
+    "name": "Bluetooth Low Energy Scanner",
+    "author": "devkiraa",
+    "version": "v1.0",
+    "category": "Bluetooth",
+    "size": "3 KiB",
+    "description": "Scans for nearby Bluetooth Low Energy devices and displays the results.",
+    "script_filename": "ble_scanner.py",
+    "changelog": "v1.0 - Initial release."
+  }
+]
