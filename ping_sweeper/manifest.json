@@ -1,0 +1,11 @@
+{
+  "id": "ping_sweeper",
+  "name": "Ping Sweeper",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Tools",
+  "size": "2 KiB",
+  "description": "A general purpose network tool.",
+  "script_filename": "ping_sweeper.py",
+  "changelog": "v1.0 - Initial release."
+}

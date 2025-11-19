@@ -1,0 +1,11 @@
+{
+  "id": "http_sniffer",
+  "name": "Http Sniffer",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Wi-Fi",
+  "size": "2 KiB",
+  "description": "A tool for Wi-Fi analysis.",
+  "script_filename": "http_sniffer.py",
+  "changelog": "v1.0 - Initial release."
+}

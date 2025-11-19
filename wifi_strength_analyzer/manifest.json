@@ -1,0 +1,11 @@
+{
+  "id": "wifi_strength_analyzer",
+  "name": "Wifi Strength Analyzer",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Wi-Fi",
+  "size": "2 KiB",
+  "description": "A tool for Wi-Fi analysis.",
+  "script_filename": "wifi_strength_analyzer.py",
+  "changelog": "v1.0 - Initial release."
+}

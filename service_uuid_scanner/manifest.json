@@ -1,0 +1,20 @@
+{
+  "id": "service_uuid_scanner",
+  "name": "Service Uuid Scanner",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Bluetooth",
+  "size": "2 KiB",
+  "description": "A tool for Bluetooth analysis.",
+  "script_filename": "service_uuid_scanner.py",
+  "changelog": "v1.0 - Initial release.",
+  "parameters": [
+    {
+      "name": "uuid",
+      "label": "Service UUID",
+      "type": "text",
+      "required": true,
+      "default": "0x180D"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "evil_twin_creator",
+  "name": "Evil Twin Creator",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Wi-Fi",
+  "size": "2 KiB",
+  "description": "A tool for Wi-Fi analysis.",
+  "script_filename": "evil_twin_creator.py",
+  "changelog": "v1.0 - Initial release.",
+  "parameters": [
+    {
+      "name": "ssid",
+      "label": "SSID to Spoof",
+      "type": "text",
+      "required": true
+    }
+  ]
+}

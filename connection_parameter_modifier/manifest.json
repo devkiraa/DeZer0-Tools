@@ -1,0 +1,11 @@
+{
+  "id": "connection_parameter_modifier",
+  "name": "Connection Parameter Modifier",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Tools",
+  "size": "2 KiB",
+  "description": "A tool for Bluetooth analysis.",
+  "script_filename": "connection_parameter_modifier.py",
+  "changelog": "v1.0 - Initial release."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "characteristic_reader_writer",
+  "name": "Characteristic Reader Writer",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Tools",
+  "size": "2 KiB",
+  "description": "A tool for Bluetooth analysis.",
+  "script_filename": "characteristic_reader_writer.py",
+  "changelog": "v1.0 - Initial release.",
+  "parameters": [
+    {
+      "name": "target_address",
+      "label": "Target Address",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "service_uuid",
+      "label": "Service UUID",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "characteristic_uuid",
+      "label": "Characteristic UUID",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "write_value",
+      "label": "Value to Write (optional)",
+      "type": "text",
+      "required": false
+    }
+  ]
+}

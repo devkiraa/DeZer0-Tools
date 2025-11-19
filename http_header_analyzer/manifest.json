@@ -1,0 +1,20 @@
+{
+  "id": "http_header_analyzer",
+  "name": "Http Header Analyzer",
+  "author": "DeZer0 Tech team",
+  "version": "v1.0",
+  "category": "Network",
+  "size": "2 KiB",
+  "description": "A general purpose network tool.",
+  "script_filename": "http_header_analyzer.py",
+  "changelog": "v1.0 - Initial release.",
+  "parameters": [
+    {
+      "name": "url",
+      "label": "URL",
+      "type": "text",
+      "required": true,
+      "default": "http://example.com"
+    }
+  ]
+}
